@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="shellcode-tester — Lightweight Qt desktop runner for Windows shellcode">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8FF"/>
+      <stop offset="52%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <radialGradient id="glow-violet" cx="17%" cy="36%" r="48%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-sky" cx="84%" cy="72%" r="46%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.12"/>
+      <stop offset="65%" stop-color="#4F46E5" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#7C3AED" stop-opacity="0.85"/>
+      <stop offset="58%" stop-color="#4F46E5" stop-opacity="0.85"/>
+      <stop offset="86%" stop-color="#0284C7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="65%" stop-color="#312E81"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="emblem-stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#7C3AED" fill-opacity="0.22"/>
+    </pattern>
+    <clipPath id="frame-clip">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <rect width="1200" height="320" fill="url(#bg-light)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow-violet)"/>
+    <rect width="1200" height="320" fill="url(#glow-sky)"/>
+
+    <rect x="0" y="0" width="1200" height="2" fill="url(#accent-line)"/>
+    <rect x="0" y="318" width="1200" height="2" fill="url(#accent-line)" opacity="0.5"/>
+
+    <!-- Bespoke Left Emblem: Desktop Testbench Window with Hex Matrix & Run Play Trigger -->
+    <g transform="translate(130, 160)">
+      <rect x="-60" y="-50" width="120" height="100" rx="12" fill="#FFFFFF" fill-opacity="0.94" stroke="url(#emblem-stroke)" stroke-width="1.7"/>
+      <line x1="-60" y1="-30" x2="60" y2="-30" stroke="#DDD6FE" stroke-width="1.2"/>
+      <circle cx="-46" cy="-40" r="3" fill="#7C3AED"/>
+      <circle cx="-35" cy="-40" r="3" fill="#4F46E5"/>
+      <circle cx="-24" cy="-40" r="3" fill="#0284C7"/>
+      <rect x="18" y="-44" width="32" height="8" rx="3" fill="#EDE9FE" stroke="#8B5CF6" stroke-opacity="0.45"/>
+
+      <rect x="-48" y="-20" width="24" height="12" rx="3" fill="#EDE9FE" stroke="#7C3AED" stroke-opacity="0.5"/>
+      <rect x="-18" y="-20" width="24" height="12" rx="3" fill="#F5F3FF" stroke="#8B5CF6" stroke-opacity="0.45"/>
+      <rect x="-48" y="-2" width="24" height="12" rx="3" fill="#E0E7FF" stroke="#4F46E5" stroke-opacity="0.45"/>
+      <rect x="-18" y="-2" width="24" height="12" rx="3" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.5"/>
+      <rect x="-48" y="16" width="54" height="12" rx="3" fill="#F1F5F9" stroke="#94A3B8" stroke-opacity="0.4"/>
+
+      <circle cx="30" cy="14" r="20" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.7"/>
+      <polygon points="25,5 25,23 40,14" fill="#4F46E5"/>
+    </g>
+
+    <!-- Center Typography -->
+    <g transform="translate(232, 8)">
+      <text x="0" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#7C3AED">QT SHELLCODE TESTBENCH</text>
+      <text x="0" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="0.8" fill="url(#wordmark)">shellcode-tester</text>
+      <text x="0" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">Lightweight Qt desktop runner for Windows shellcode</text>
+
+      <!-- Capability Pills -->
+      <g transform="translate(0, 224)" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+        <rect x="0" y="0" width="112" height="28" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-opacity="0.45"/>
+        <text x="56" y="14.5" text-anchor="middle" dominant-baseline="central" fill="#6D28D9">Qt Widgets</text>
+
+        <rect x="124" y="0" width="160" height="28" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.45"/>
+        <text x="204" y="14.5" text-anchor="middle" dominant-baseline="central" fill="#0369A1">VirtualAlloc RWX</text>
+
+        <rect x="296" y="0" width="118" height="28" rx="6" fill="#E0E7FF" stroke="#4F46E5" stroke-opacity="0.45"/>
+        <text x="355" y="14.5" text-anchor="middle" dominant-baseline="central" fill="#3730A3">Xmake / MIT</text>
+      </g>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="868" y1="48" x2="868" y2="272" stroke="#D8D2F2" stroke-width="1.2"/>
+
+    <!-- Right Visual Panel: Hex Parser & Execution Flow -->
+    <g transform="translate(894, 52)" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5">
+      <rect x="0" y="0" width="276" height="216" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#D8D2F2" stroke-width="1"/>
+      <text x="14" y="24" fill="#6D28D9" font-weight="600">// Accepted Hex Inputs</text>
+      <text x="14" y="46" fill="#4338CA">\x90\x90\xC3  |  0x90, 0xC3</text>
+      <text x="14" y="66" fill="#0369A1">90 90 C3      |  9090C3</text>
+
+      <line x1="14" y1="82" x2="262" y2="82" stroke="#EDE9FE" stroke-width="1"/>
+
+      <text x="14" y="104" fill="#475569">Strip : 0x | \x | \s | ,</text>
+      <text x="14" y="126" fill="#475569">Offset: 0 .. 0xFFFF</text>
+      <text x="14" y="148" fill="#3730A3">Alloc : VirtualAlloc(..., RWX)</text>
+      <text x="14" y="170" fill="#0369A1">Call  : ((void(*)())buf+ep)()</text>
+      <text x="14" y="192" fill="#6D28D9">Free  : VirtualFree(RELEASE)</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#D8D2F2" stroke-width="1.2"/>
+</svg>
